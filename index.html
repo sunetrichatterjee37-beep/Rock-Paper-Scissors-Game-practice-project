@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors Game with sunetri </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Rock Paper Scissors</h1>
+
+        <div class="score-board">
+
+            <div class="score">
+                <h2>You</h2>
+                <span id="user-score">0</span>
+            </div>
+
+            <div class="score">
+                <h2>Computer</h2>
+                <span id="computer-score">0</span>
+            </div>
+
+        </div>
+
+        <h2 class="heading">Choose Your Move</h2>
+
+        <div class="choices">
+
+            <div class="choice" data-choice="rock">
+                <img src="rock.png" alt="Stone">
+                <p>Stone</p>
+            </div>
+
+            <div class="choice" data-choice="paper">
+                <img src="paper.png" alt="Paper">
+                <p>Paper</p>
+            </div>
+
+            <div class="choice" data-choice="scissors">
+                <img src="scissors.jpg" alt="Scissors">
+                <p>Scissors</p>
+            </div>
+
+        </div>
+
+        <div class="result">
+
+            <h2>Your Choice:
+                <span id="user-choice">-</span>
+            </h2>
+
+            <h2>Computer Choice:
+                <span id="computer-choice">-</span>
+            </h2>
+
+            <h1 id="message">
+                Play Your Move!
+            </h1>
+
+        </div>
+
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
